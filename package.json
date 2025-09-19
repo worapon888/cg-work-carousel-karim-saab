@@ -1,0 +1,16 @@
+{
+  "name": "cg-work-carousel-karim-saab",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "gsap": "^3.13.0"
+  }
+}
